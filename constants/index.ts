@@ -13,6 +13,26 @@ properties: 'api/properties',
 users: 'api/users',
 };
 
+
+
+export const API_ENDPOINTS = {
+  properties: process.env.NEXT_PUBLIC_API_BASE_URL 
+    ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/api/properties`
+    : '/api/properties',
+    
+  bookings: process.env.NEXT_PUBLIC_API_BASE_URL 
+    ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/api/bookings`
+    : '/api/bookings',
+    
+  property: (id: string) => process.env.NEXT_PUBLIC_API_BASE_URL 
+    ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/api/properties/${id}`
+    : `/api/properties/${id}`,
+    
+  reviews: (propertyId: string) => process.env.NEXT_PUBLIC_API_BASE_URL 
+    ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/api/properties/${propertyId}/reviews`
+    : `/api/properties/${propertyId}/reviews`
+};
+
 // Filters for properties
 export const FILTERS = ["Top Villa", "Self Checkin", "Beachfront", "Luxury", "Mountain View"];
 

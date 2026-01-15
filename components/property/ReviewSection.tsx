@@ -20,8 +20,10 @@ const ReviewSection: React.FC<ReviewSectionProps> = ({ propertyId }) => {
         setLoading(true);
         setError(null);
         
-        const response = await axios.get(`/api/properties/${propertyId}/reviews`);
-        setReviews(response.data);
+      
+        const response = await axios.get(
+  `${process.env.NEXT_PUBLIC_API_BASE_URL || ''}/api/properties/${propertyId}/reviews`
+);
       } catch (error) {
         console.error("Error fetching reviews:", error);
         setError("Failed to load reviews. Please try again.");

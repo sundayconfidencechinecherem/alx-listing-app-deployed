@@ -1,9 +1,9 @@
-# ALX Listing App
+# ALX Property Listing App
 
 A modern Airbnb clone built with Next.js, TypeScript, and TailwindCSS.
 
-## Project Overview
-This project aims to create a property listing platform similar to Airbnb, focusing on clean design, responsive layouts, and reusable components.
+## Overview
+This is a  property listing platform inspired by Airbnb. It's a Next.js application which allows users to browse properties, view detailed listings, make bookings, and manage their reservations in a responsive, modern interface.
 
 ## Project Structure
 - `components/` - Reusable React components

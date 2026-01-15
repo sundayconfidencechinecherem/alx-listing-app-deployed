@@ -85,8 +85,12 @@ const BookingForm = () => {
     
     try {
       // Make API call to submit booking
-      const response = await axios.post("/api/bookings", formData);
       
+      const response = await axios.post(
+  `${process.env.NEXT_PUBLIC_API_BASE_URL || ''}/api/bookings`,
+  formData
+);
+
       if (response.data.success) {
         setSuccess(true);
         // Optional: Redirect to success page or show success message

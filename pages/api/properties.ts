@@ -44,8 +44,7 @@ export default function handler(
         return res.status(200).json(property);
       } else {
         return res.status(404).json({ 
-          error: "Property not found",
-          requestedId: decodedId
+          error: "Property not found"
         });
       }
     }

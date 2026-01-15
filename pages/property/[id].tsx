@@ -23,7 +23,10 @@ export default function PropertyPage() {
         setError(null);
         
         // Make API call to fetch property by ID
-        const response = await axios.get(`/api/properties/${id}`);
+       
+        const response = await axios.get(
+  `${process.env.NEXT_PUBLIC_API_BASE_URL || ''}/api/properties/${id}`
+);
         setProperty(response.data);
       } catch (error: any) {
         console.error("Error fetching property details:", error);

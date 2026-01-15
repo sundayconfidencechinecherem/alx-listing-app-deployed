@@ -23,7 +23,10 @@ const Home: React.FC<HomeProps> = ({ searchResults }) => {
         setError(null);
         
         // Make API call to fetch properties
-        const response = await axios.get("/api/properties");
+        
+        const response = await axios.get(
+  `${process.env.NEXT_PUBLIC_API_BASE_URL || ''}/api/properties`
+);
         
         // Set properties from API response
         setProperties(response.data);
